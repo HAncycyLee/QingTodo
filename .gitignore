@@ -1,0 +1,17 @@
+/build/
+/dist/
+.vs/
+*.user
+*.suo
+*.exe
+*.pdb
+*.log
+*.lnk
+*.bak
+*.tmp
+todos.json*
+test-profile/
+.env
+.env.*
+Thumbs.db
+Desktop.ini
